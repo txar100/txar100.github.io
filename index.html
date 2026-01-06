@@ -3,88 +3,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>txar100 | Portafolio Digital</title>
-    <!-- Carga de Tailwind CSS para estilos modernos y responsivos -->
+    <title>txar100 | Arquitecto de Soluciones Web</title>
+    <!-- Carga de Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        /* Configuración de fuente Inter para un aspecto limpio */
+        /* Configuración de fuente Inter y fondo oscuro */
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f7f7f7;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
+            background-color: #1a1a1a; /* Fondo oscuro casi negro */
+        }
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
         }
     </style>
 </head>
-<body>
+<body class="text-gray-200">
 
-    <!-- Contenedor Principal (Centrado y Responsive) -->
-    <div class="w-full max-w-4xl mx-auto p-4 sm:p-8 lg:p-12">
-        
-        <!-- Tarjeta de Contenido Principal -->
-        <div class="bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-8 border-indigo-600 transform transition duration-500 hover:shadow-3xl hover:scale-[1.01]">
-            
-            <!-- Encabezado y Perfil -->
-            <header class="text-center mb-8">
-                <!-- Imagen o Avatar (Placeholder) -->
-                <img src="https://placehold.co/100x100/4f46e5/ffffff?text=TX" alt="Avatar de txar100" 
-                     class="w-24 h-24 rounded-full mx-auto ring-4 ring-indigo-300 mb-4 object-cover transition duration-300 hover:scale-105">
+    <!-- Navbar/Header Fijo (Simulado) -->
+    <nav class="w-full bg-gray-900 shadow-lg fixed top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-extrabold text-emerald-400">txar100</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#about" class="text-gray-300 hover:bg-gray-700 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Sobre Mí</a>
+                        <a href="#skills" class="text-gray-300 hover:bg-gray-700 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Habilidades</a>
+                        <a href="#projects" class="text-gray-300 hover:bg-gray-700 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Proyectos</a>
+                        <a href="#contact" class="bg-emerald-600 text-white px-3 py-2 rounded-md text-sm font-medium hover:bg-emerald-700 transition duration-200">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Contenido Principal -->
+    <main class="pt-16">
+
+        <!-- Sección HERO -->
+        <section class="section-padding bg-gray-900 border-b border-gray-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <img src="https://placehold.co/120x120/10b981/ffffff?text=TX" alt="Avatar de txar100" 
+                     class="w-32 h-32 rounded-full mx-auto ring-4 ring-emerald-400 mb-6 object-cover shadow-xl">
                 
-                <h1 class="text-4xl font-extrabold text-gray-900 mb-1">txar100</h1>
-                <p class="text-xl text-indigo-600 font-medium">Desarrollador, Creador y Entusiasta de la Tecnología</p>
-                <div class="mt-3 flex justify-center space-x-4">
-                    <a href="#" class="text-gray-500 hover:text-indigo-600 transition duration-150">
-                        <!-- Icono de GitHub (SVG) -->
-                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.805 8.207 11.387.6.111.82-.25.82-.553 0-.271-.01-1.287-.01-2.28 0-.745-.274-1.213-.57-1.464-1.993.447-2.73-1.026-2.73-1.026-.4-.99-.977-1.25-1.5-.724-.523.365-1.442.997-.04.974.72.716 1.83.693 2.14.534.072-.416.282-.716.516-.883-1.785-.202-3.664-.89-3.664-3.96 0-.875.312-1.594.823-2.156-.084-.202-.358-1.015.078-2.11 0 0 .67-.216 2.2.825.645-.18 1.33-.27 2.01-.27.68 0 1.365.09 2.01.27 1.53-1.041 2.2-.825 2.2-.825.437 1.095.162 1.908.078 2.11.51.562.822 1.281.822 2.156 0 3.076-1.882 3.754-3.67 3.957.288.249.544.75.544 1.512 0 1.093-.01 1.977-.01 2.247 0 .303.22.667.825.553 4.773-1.581 8.204-6.085 8.204-11.387c0-6.627-5.372-12-12-12z"/></svg>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white mb-4 leading-tight">
+                    Hola, soy <span class="text-emerald-400">txar100</span>
+                </h1>
+                <p class="text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+                    Transformo ideas complejas en experiencias web elegantes y de alto rendimiento. Enfocado en la excelencia y la usabilidad.
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#projects" class="bg-emerald-600 text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-emerald-700 transition duration-300 transform hover:scale-105">
+                        Ver Portafolio
+                    </a>
+                    <a href="#contact" class="border border-emerald-400 text-emerald-400 font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-emerald-400 hover:text-gray-900 transition duration-300 transform hover:scale-105">
+                        Contactar
                     </a>
                 </div>
-            </header>
+            </div>
+        </section>
 
-            <!-- Sección de Habilidades -->
-            <section class="mb-8">
-                <h2 class="text-2xl font-bold text-gray-700 border-b-2 border-indigo-200 pb-2 mb-4">Mis Habilidades Clave</h2>
-                <div class="flex flex-wrap gap-3 justify-center">
-                    <span class="px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full text-sm font-semibold shadow-md">JavaScript (ES6+)</span>
-                    <span class="px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full text-sm font-semibold shadow-md">HTML5 & CSS3</span>
-                    <span class="px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full text-sm font-semibold shadow-md">Diseño Responsive</span>
-                    <span class="px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full text-sm font-semibold shadow-md">Control de Versiones (Git)</span>
-                    <span class="px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full text-sm font-semibold shadow-md">Aprendizaje Rápido</span>
+        <!-- Sección SOBRE MÍ -->
+        <section id="about" class="section-padding">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12 border-b-2 border-emerald-500 pb-2 inline-block mx-auto text-white">
+                    Sobre Mí
+                </h2>
+                <div class="max-w-3xl mx-auto text-lg text-gray-400 space-y-4 leading-relaxed">
+                    <p>
+                        Mi viaje en el desarrollo comenzó explorando la intersección entre la funcionalidad y el diseño. Con una base sólida en el stack estático (HTML, CSS y JavaScript), he evolucionado para especializarme en la creación de interfaces rápidas y accesibles, priorizando la experiencia del usuario final.
+                    </p>
+                    <p>
+                        Soy un firme creyente en el código limpio y bien documentado. Mi enfoque va más allá de solo escribir líneas; busco construir soluciones que sean escalables y fáciles de mantener, utilizando metodologías ágiles y un estricto control de versiones con Git. La mejora continua es mi principal motor.
+                    </p>
+                    <p>
+                        Actualmente, estoy explorando el potencial de las nuevas APIs web y herramientas modernas para llevar mis proyectos al siguiente nivel. ¡Siempre listo para un nuevo desafío!
+                    </p>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- Sección de Proyectos (Inventados) -->
-            <section class="mb-8">
-                <h2 class="text-2xl font-bold text-gray-700 border-b-2 border-indigo-200 pb-2 mb-4">Proyectos Destacados</h2>
-                <div class="grid md:grid-cols-2 gap-6">
+        <!-- Sección HABILIDADES (CORREGIDA) -->
+        <section id="skills" class="section-padding bg-gray-800 border-t border-b border-gray-700">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12 border-b-2 border-emerald-500 pb-2 inline-block mx-auto text-white">
+                    Dominio Técnico
+                </h2>
+                <!-- USAMOS GRID FLEXIBLE EN LUGAR DE CADA TARJETA TENER UN ANCHO FIJO -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-4xl mx-auto">
+                    <!-- Tarjeta de Habilidad -->
+                    <div class="bg-gray-900 p-4 rounded-xl shadow-lg text-center border-b-4 border-emerald-500 hover:shadow-2xl transition duration-300">
+                        <span class="block text-xl font-bold text-emerald-400">Frontend Core</span>
+                        <p class="text-gray-400 text-sm mt-1">HTML5, CSS3, JavaScript (ES6+)</p>
+                    </div>
+                    <!-- Tarjeta de Habilidad - SOLUCIÓN: Quitamos el ancho fijo (sm:w-48) y reducimos el tamaño de fuente del título a xl -->
+                    <div class="bg-gray-900 p-4 rounded-xl shadow-lg text-center border-b-4 border-emerald-500 hover:shadow-2xl transition duration-300">
+                        <span class="block text-xl font-bold text-emerald-400">Frameworks/Libs</span>
+                        <p class="text-gray-400 text-sm mt-1">Tailwind CSS, React (conocimiento básico)</p>
+                    </div>
+                    <!-- Tarjeta de Habilidad -->
+                    <div class="bg-gray-900 p-4 rounded-xl shadow-lg text-center border-b-4 border-emerald-500 hover:shadow-2xl transition duration-300">
+                        <span class="block text-xl font-bold text-emerald-400">Herramientas</span>
+                        <p class="text-gray-400 text-sm mt-1">Git, GitHub, VS Code</p>
+                    </div>
+                    <!-- Tarjeta de Habilidad -->
+                    <div class="bg-gray-900 p-4 rounded-xl shadow-lg text-center border-b-4 border-emerald-500 hover:shadow-2xl transition duration-300">
+                        <span class="block text-xl font-bold text-emerald-400">Diseño</span>
+                        <p class="text-gray-400 text-sm mt-1">Diseño Responsivo, UX/UI básico</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección PROYECTOS -->
+        <section id="projects" class="section-padding">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12 border-b-2 border-emerald-500 pb-2 inline-block mx-auto text-white">
+                    Proyectos Destacados
+                </h2>
+                
+                <div class="grid md:grid-cols-3 gap-8">
                     
                     <!-- Tarjeta de Proyecto 1 -->
-                    <div class="bg-gray-50 p-4 rounded-lg shadow-inner hover:bg-white transition duration-200">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Sistema de Gestión 'Nova'</h3>
-                        <p class="text-gray-600 text-sm">Plataforma interna desarrollada para optimizar la logística de un pequeño almacén, reduciendo los errores de inventario en un 30%. Implementado con JS puro.</p>
-                        <a href="#" class="text-indigo-500 hover:text-indigo-700 text-sm font-medium mt-2 inline-block">Ver repositorio →</a>
+                    <div class="bg-gray-800 rounded-xl shadow-xl p-6 transition duration-300 hover:shadow-emerald-500/50 hover:bg-gray-700">
+                        <h3 class="text-xl font-bold text-white mb-2">Sistema de Gestión 'Nova'</h3>
+                        <p class="text-gray-400 text-sm mb-4">Plataforma interna desarrollada para optimizar la logística de un pequeño almacén, utilizando técnicas de caching para mejorar la velocidad de carga.</p>
+                        <a href="#" class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-medium">
+                            Ver Código
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
                     </div>
 
                     <!-- Tarjeta de Proyecto 2 -->
-                    <div class="bg-gray-50 p-4 rounded-lg shadow-inner hover:bg-white transition duration-200">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Visualizador de Datos 'Aura'</h3>
-                        <p class="text-gray-600 text-sm">Web estática que consume datos públicos (mock data) y los presenta en gráficos interactivos y tablas dinámicas para una mejor comprensión.</p>
-                        <a href="#" class="text-indigo-500 hover:text-indigo-700 text-sm font-medium mt-2 inline-block">Ver demostración →</a>
+                    <div class="bg-gray-800 rounded-xl shadow-xl p-6 transition duration-300 hover:shadow-emerald-500/50 hover:bg-gray-700">
+                        <h3 class="text-xl font-bold text-white mb-2">Visualizador de Datos 'Aura'</h3>
+                        <p class="text-gray-400 text-sm mb-4">Web estática que consume una API pública (mock) y presenta datos en gráficos dinámicos con D3.js, centrándose en la interactividad.</p>
+                        <a href="#" class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-medium">
+                            Ver Demostración
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
                     </div>
+
+                    <!-- Tarjeta de Proyecto 3 (Nuevo) -->
+                    <div class="bg-gray-800 rounded-xl shadow-xl p-6 transition duration-300 hover:shadow-emerald-500/50 hover:bg-gray-700">
+                        <h3 class="text-xl font-bold text-white mb-2">Blog Estático 'Sentinel'</h3>
+                        <p class="text-gray-400 text-sm mb-4">Un blog personal de alto rendimiento usando Jekyll (simulado) para la publicación de artículos técnicos y reflexiones sobre desarrollo web.</p>
+                        <a href="#" class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-medium">
+                            Leer Artículos
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- Pie de Página / Contacto -->
-            <footer class="text-center pt-6 border-t border-gray-100">
-                <p class="text-gray-500 text-sm">
-                    © 2024 txar100. Construido con <span class="text-red-500">♥</span> y GitHub Pages.
+        <!-- Sección CTA / Contacto (Nuevo) -->
+        <section id="contact" class="bg-gray-900 section-padding border-t border-gray-800">
+            <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-white mb-4">¿Hablamos de tu próximo proyecto?</h2>
+                <p class="text-xl text-gray-400 mb-8">
+                    Estoy disponible para nuevas oportunidades y colaboraciones.
                 </p>
-            </footer>
+                <a href="#" class="bg-emerald-600 text-white font-bold py-4 px-10 rounded-full text-lg shadow-xl hover:bg-emerald-700 transition duration-300 transform hover:scale-105">
+                    Enviar un mensaje 📧
+                </a>
+            </div>
+        </section>
 
+    </main>
+
+    <!-- Pie de Página Profesional -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-6">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+            <p>© 2024 txar100 | Portafolio Digital.</p>
+            <div class="flex space-x-4 mt-4 md:mt-0">
+                 <a href="#" class="text-gray-400 hover:text-emerald-400 transition duration-150">GitHub</a>
+                 <a href="#" class="text-gray-400 hover:text-emerald-400 transition duration-150">LinkedIn</a>
+            </div>
         </div>
-        
-    </div>
+    </footer>
     
 </body>
 </html>
